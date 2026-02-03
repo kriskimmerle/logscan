@@ -1,0 +1,14 @@
+2026-02-03 10:15:23 INFO  Starting application server on port 8080
+2026-02-03 10:15:24 INFO  Database connection established
+2026-02-03 10:15:25 INFO  Loaded 15 configuration entries
+2026-02-03 10:15:26 DEBUG Health check passed: latency 23ms
+2026-02-03 10:15:27 INFO  Request completed: GET /api/status 200 OK (45ms)
+2026-02-03 10:15:28 DEBUG Cache hit rate: 87.3%
+2026-02-03 10:15:29 INFO  Processing batch job #4521
+2026-02-03 10:15:30 WARN  High memory usage: 78% (threshold: 80%)
+2026-02-03 10:15:31 INFO  Request completed: POST /api/webhook 202 Accepted (12ms)
+2026-02-03 10:15:32 DEBUG Worker pool: 8/16 active
+2026-02-03 10:15:33 INFO  Scheduled task executed: cleanup_temp_files
+2026-02-03 10:15:34 INFO  Metric exported: request_count=1523 error_count=3
+2026-02-03 10:15:35 DEBUG Version: 2.4.1.0 build 20260203
+2026-02-03 10:15:36 INFO  Server ready, accepting connections

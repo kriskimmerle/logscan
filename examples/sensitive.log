@@ -1,0 +1,19 @@
+2026-02-03 10:15:23 INFO  Starting application server on port 8080
+2026-02-03 10:15:24 INFO  Database connection established
+2026-02-03 10:15:25 DEBUG Authenticating user john.doe@example.com
+2026-02-03 10:15:26 DEBUG Request headers: Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c
+2026-02-03 10:15:27 INFO  User authenticated successfully
+2026-02-03 10:15:28 DEBUG Payment processing for card: 4532-0151-2345-6789
+2026-02-03 10:15:29 INFO  Connecting to postgres://admin:supersecretpassword@db.example.com:5432/myapp
+2026-02-03 10:15:30 WARN  API key loaded: api_key=FAKE_EXAMPLE_KEY_abc123def456ghi789
+2026-02-03 10:15:31 DEBUG AWS credentials: AKIAIOSFODNN7EXAMPLE
+2026-02-03 10:15:32 INFO  Sending notification to user phone: (555) 123-4567
+2026-02-03 10:15:33 DEBUG Processing SSN for verification: 123-45-6789
+2026-02-03 10:15:34 ERROR Failed login attempt from 203.0.113.42
+2026-02-03 10:15:35 DEBUG GitHub token found in env: ghp_FAKE00EXAMPLE00TOKEN00DONOTUSE00abcdef
+2026-02-03 10:15:36 WARN  password=MyS3cretP@ssword! in config
+2026-02-03 10:15:37 DEBUG Patient MRN: MRN-2024-ABC123
+2026-02-03 10:15:38 INFO  DOB: dob=1990-05-15
+2026-02-03 10:15:39 INFO  secret=EXAMPLE_TOKEN_DO_NOT_USE_1234567890abcdef
+2026-02-03 10:15:40 INFO  Processing complete, 15 records handled
+2026-02-03 10:15:41 INFO  Server shutdown initiated
